@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Gemini AI Voice Assistant",
+  "description": "A real-time voice assistant that uses the Gemini Live API for conversational AI. It features session memory and low-latency audio streaming for a natural interaction experience.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
